@@ -8,5 +8,7 @@
 </p>
 
 <p align="center">
-  <img width="456" alt="Go, Java, Python, Spring, PostgreSQL, Redis, Docker, AWS and GitLab" src="https://skillicons.dev/icons?i=go,java,python,spring,postgres,redis,docker,aws,gitlab&amp;theme=dark&amp;perline=9">
+  <picture>
+    <img width="456" alt="Go, Java, Python, Spring, PostgreSQL, Redis, Docker, AWS and GitLab" src="https://skillicons.dev/icons?i=go,java,python,spring,postgres,redis,docker,aws,gitlab&amp;theme=dark&amp;perline=9">
+  </picture>
 </p>
